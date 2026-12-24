@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prajwal Sonkusare — AI Engineer</title>
+  <meta name="description" content="Prajwal Sonkusare — AI engineer building agents, RAG systems and deep learning models that check their own answers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-nav" id="siteNav">
+    <a class="nav-brand" href="#about" aria-label="Prajwal Sonkusare — top">PS</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" class="nav-link is-active" data-section="about">About</a>
+      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#education" class="nav-link" data-section="education">Education</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. ABOUT -->
+    <section id="about" class="section hero" aria-label="About">
+      <!-- Subtle Mumbai skyline backdrop behind the portrait -->
+      <div class="mumbai-backdrop" aria-hidden="true">
+        <svg class="mumbai-svg" viewBox="0 0 920 760" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="mumbaiStroke" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#6b4a2f" stop-opacity="0" />
+              <stop offset="28%" stop-color="#d99a5b" stop-opacity="0.38" />
+              <stop offset="72%" stop-color="#d99a5b" stop-opacity="0.46" />
+              <stop offset="100%" stop-color="#6b4a2f" stop-opacity="0.14" />
+            </linearGradient>
+            <linearGradient id="mumbaiFill" x1="460" y1="300" x2="460" y2="760" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3a2718" stop-opacity="0.22" />
+              <stop offset="65%" stop-color="#17100b" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#0e0a08" stop-opacity="0" />
+            </linearGradient>
+            <radialGradient id="harborGlow" cx="62%" cy="62%" r="42%">
+              <stop offset="0%" stop-color="#d99a5b" stop-opacity="0.14" />
+              <stop offset="60%" stop-color="#6b4a2f" stop-opacity="0.05" />
+              <stop offset="100%" stop-color="#0e0a08" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- Soft ambient harbor warmth -->
+          <rect x="0" y="0" width="920" height="760" fill="url(#harborGlow)" />
+
+          <!-- Bandra-Worli Sea Link (far left-back, whisper delicate) -->
+          <g stroke="url(#mumbaiStroke)" stroke-width="0.9" opacity="0.72">
+            <!-- Twin leaning cable-stayed pylon -->
+            <path d="M266 566 L296 348 L302 348 L328 566" />
+            <path d="M284 440 L312 440" />
+            <path d="M291 392 L306 392" />
+            <!-- Fan of delicate stay cables -->
+            <line x1="297" y1="354" x2="118" y2="566" />
+            <line x1="297" y1="364" x2="152" y2="566" />
+            <line x1="297" y1="374" x2="186" y2="566" />
+            <line x1="297" y1="384" x2="218" y2="566" />
+            <line x1="301" y1="354" x2="462" y2="566" />
+            <line x1="301" y1="364" x2="430" y2="566" />
+            <line x1="301" y1="374" x2="398" y2="566" />
+            <line x1="301" y1="384" x2="366" y2="566" />
+            <!-- Bridge deck -->
+            <line x1="60" y1="566" x2="520" y2="566" stroke-width="1.1" />
+          </g>
+
+          <!-- Subtle Art Deco / South Mumbai skyline silhouette -->
+          <path d="M120 566 L120 520 L146 520 L146 492 L176 492 L176 534 L208 534 L208 468 L234 468 L234 456 L246 456 L246 532 L364 532 L364 478 L398 478 L398 446 L426 446 L426 490 L460 490 L460 566
+                   M712 566 L712 486 L744 486 L744 440 L768 440 L768 418 L788 418 L788 462 L818 462 L818 498 L858 498 L858 526 L900 526 L900 566"
+                fill="url(#mumbaiFill)" stroke="url(#mumbaiStroke)" stroke-width="0.8" />
+
+          <!-- Taj Mahal Palace dome silhouette (tucked softly behind-right of Gateway) -->
+          <g fill="url(#mumbaiFill)" stroke="url(#mumbaiStroke)" stroke-width="0.95" opacity="0.85">
+            <rect x="650" y="458" width="128" height="108" />
+            <path d="M674 458 C674 406 754 406 754 458 Z" />
+            <line x1="714" y1="406" x2="714" y2="380" />
+            <circle cx="714" cy="378" r="2.2" fill="#d99a5b" fill-opacity="0.45" stroke="none" />
+            <!-- Corner mini domes -->
+            <path d="M652 458 C652 442 670 442 670 458" />
+            <path d="M758 458 C758 442 776 442 776 458" />
+            <!-- Subtle arched window grid -->
+            <path d="M666 490 A6 6 0 0 1 678 490 M688 490 A6 6 0 0 1 700 490 M710 490 A6 6 0 0 1 722 490 M732 490 A6 6 0 0 1 744 490 M754 490 A6 6 0 0 1 766 490" opacity="0.55" />
+            <path d="M666 520 A6 6 0 0 1 678 520 M688 520 A6 6 0 0 1 700 520 M710 520 A6 6 0 0 1 722 520 M732 520 A6 6 0 0 1 744 520 M754 520 A6 6 0 0 1 766 520" opacity="0.45" />
+          </g>
+
+          <!-- Gateway of India (iconic arched silhouette, right-center) -->
+          <g fill="url(#mumbaiFill)" stroke="url(#mumbaiStroke)" stroke-width="1.15" opacity="0.92">
+            <!-- Outer body -->
+            <path d="M518 566 L518 456 L534 456 L534 434 L544 434 L544 456 L558 456 L558 446 C558 424 624 424 624 446 L624 456 L638 456 L638 434 L648 434 L648 456 L664 456 L664 566" />
+            <!-- Central great arch -->
+            <path d="M562 566 L562 516 C562 478 620 478 620 516 L620 566" fill="#17100b" fill-opacity="0.55" />
+            <!-- Side arches -->
+            <path d="M532 566 L532 536 C532 522 550 522 550 536 L550 566" opacity="0.7" />
+            <path d="M632 566 L632 536 C632 522 650 522 650 536 L650 566" opacity="0.7" />
+            <!-- Finial spires -->
+            <line x1="591" y1="428" x2="591" y2="410" />
+            <line x1="539" y1="434" x2="539" y2="418" />
+            <line x1="643" y1="434" x2="643" y2="418" />
+            <!-- Delicate cornice lines -->
+            <line x1="518" y1="472" x2="664" y2="472" opacity="0.65" />
+            <line x1="518" y1="482" x2="664" y2="482" opacity="0.45" />
+          </g>
+
+          <!-- Marine Drive / Queen's Necklace gentle sweeping arc & tiny warm lights -->
+          <path d="M120 622 C310 582 540 588 860 648" stroke="#6b4a2f" stroke-width="0.85" stroke-opacity="0.42" />
+          <path d="M180 658 C380 618 590 626 880 680" stroke="#4a3525" stroke-width="0.6" stroke-opacity="0.32" />
+          <g fill="#d99a5b">
+            <circle cx="192" cy="611" r="1.4" opacity="0.45" />
+            <circle cx="244" cy="604" r="1.6" opacity="0.52" />
+            <circle cx="298" cy="599" r="1.5" opacity="0.48" />
+            <circle cx="356" cy="596" r="1.7" opacity="0.55" />
+            <circle cx="416" cy="596" r="1.6" opacity="0.52" />
+            <circle cx="476" cy="599" r="1.7" opacity="0.58" />
+            <circle cx="536" cy="603" r="1.8" opacity="0.6" />
+            <circle cx="596" cy="610" r="1.8" opacity="0.58" />
+            <circle cx="654" cy="617" r="1.7" opacity="0.52" />
+            <circle cx="712" cy="625" r="1.6" opacity="0.48" />
+            <circle cx="766" cy="633" r="1.4" opacity="0.4" />
+            <circle cx="818" cy="642" r="1.2" opacity="0.32" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-portrait" aria-hidden="true">
+        <img src="me.jpg" alt="" class="portrait-img portrait-hero">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-name">
+            <span>Prajwal</span>
+            <span>Sonkusare</span>
+          </h1>
+          <p class="hero-location">
+            <svg class="location-pin" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M8 14.5C8 14.5 13 10.1 13 6.2C13 3.44 10.76 1.2 8 1.2C5.24 1.2 3 3.44 3 6.2C3 10.1 8 14.5 8 14.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+              <circle cx="8" cy="6.2" r="1.9" fill="currentColor" />
+            </svg>
+            Mumbai, Maharashtra
+          </p>
+          <p class="hero-tagline">
+            I build AI that has to show its work, because “trust me, bro” is not a verification strategy. My agents, RAG apps and graph neural networks come with guardrails, tests and a healthy suspicion of confident answers. I’ve also solved 840 LeetCode problems, voluntarily, which I’m told is a cry for more hobbies. (I have them: football and chess.)
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://github.com/PRAJWAL-S-7" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/prajwal-sonkusare-7370b0325/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prajwalsonkusare14@gmail.com" target="_blank" rel="noopener noreferrer">Email me</a>
+          </div>
+        </div>
+
+        <ul class="hero-logos" aria-label="Core technologies">
+          <li class="logo-chip">
+            <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python">
+            <span>Python</span>
+          </li>
+          <li class="logo-chip">
+            <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pytorch/pytorch-original.svg" alt="PyTorch">
+            <span>PyTorch</span>
+          </li>
+          <li class="logo-chip">
+            <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn">
+            <span>scikit-learn</span>
+          </li>
+          <li class="logo-chip">
+            <img class="icon-django" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/django/django-plain.svg" alt="Django">
+            <span>Django</span>
+          </li>
+          <li class="logo-chip">
+            <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="Docker">
+            <span>Docker</span>
+          </li>
+          <li class="logo-chip">
+            <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript">
+            <span>TypeScript</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. EXPERIENCE -->
+    <section id="experience" class="section experience" aria-labelledby="experience-heading">
+      <div class="container section-inner">
+        <p class="section-eyebrow" id="experience-heading">Experience</p>
+
+        <div class="exp-primary">
+          <div class="exp-copy">
+            <h2 class="exp-role">AI research intern</h2>
+            <p class="exp-meta">NIT Warangal, April to June 2026, under Prof. Raju Bhukya</p>
+            <p class="exp-desc">
+              Testing disease-gene links in a lab is slow and expensive, so I built HMGAT, a graph neural network that suggests which ones deserve the effort first. It also flags the predictions it’s unsure about, a level of honesty I wasn’t expecting from software.
+            </p>
+
+            <div class="exp-metrics">
+              <div class="metric">
+                <span class="metric-value">0.773</span>
+                <span class="metric-label">AUROC</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">0.721</span>
+                <span class="metric-label">AUPRC</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">10</span>
+                <span class="metric-label">fold cross-validation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-visual" aria-hidden="true">
+            <!-- 7 nodes and 10 thin edges, one larger central node -->
+            <svg class="graph-svg" id="gnnGraph" viewBox="0 0 420 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- 10 thin edges -->
+              <g class="graph-edges" stroke="#6b4a2f" stroke-width="1.25">
+                <line class="graph-edge" x1="210" y1="180" x2="112" y2="92" />
+                <line class="graph-edge" x1="210" y1="180" x2="312" y2="86" />
+                <line class="graph-edge" x1="210" y1="180" x2="352" y2="196" />
+                <line class="graph-edge" x1="210" y1="180" x2="294" y2="292" />
+                <line class="graph-edge" x1="210" y1="180" x2="118" y2="278" />
+                <line class="graph-edge" x1="210" y1="180" x2="66" y2="188" />
+                <line class="graph-edge" x1="112" y1="92" x2="312" y2="86" />
+                <line class="graph-edge" x1="312" y1="86" x2="352" y2="196" />
+                <line class="graph-edge" x1="294" y1="292" x2="118" y2="278" />
+                <line class="graph-edge" x1="66" y1="188" x2="112" y2="92" />
+              </g>
+              <!-- 7 nodes (cream and amber circles, one larger central node) -->
+              <g class="graph-nodes">
+                <circle class="graph-node" cx="112" cy="92" r="14" fill="#17100b" stroke="#eadfce" stroke-width="1.75" />
+                <circle class="graph-node" cx="312" cy="86" r="16" fill="#d99a5b" stroke="#eadfce" stroke-width="1.25" />
+                <circle class="graph-node" cx="352" cy="196" r="12" fill="#eadfce" />
+                <circle class="graph-node" cx="294" cy="292" r="15" fill="#17100b" stroke="#d99a5b" stroke-width="2" />
+                <circle class="graph-node" cx="118" cy="278" r="13" fill="#d99a5b" />
+                <circle class="graph-node" cx="66" cy="188" r="11" fill="#eadfce" />
+                <circle class="graph-node graph-node-center" cx="210" cy="180" r="30" fill="#d99a5b" stroke="#eadfce" stroke-width="2" />
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <div class="exp-secondary">
+          <h3 class="exp-subrole">Data analytics trainee, space radiation shielding</h3>
+          <p class="exp-meta">MNIT Jaipur, remote, June to July 2025</p>
+          <p class="exp-desc exp-desc-wide">
+            I studied which materials best shield against space radiation, using Python, the Bethe-Bloch equation and NASA’s OLTARIS. I did it all remotely, in a field that was new to me, and got no closer to space than my desk chair.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJECTS -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <div class="container section-inner">
+        <p class="section-eyebrow" id="projects-heading">Projects</p>
+
+        <div class="projects-grid">
+          <!-- Rexss -->
+          <article class="project-card">
+            <div class="flow-panel" aria-label="Rexss architecture flow">
+              <div class="flow-step">Web page</div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-step">Go MCP tools</div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-step">LangGraph agent</div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-step flow-step-accent">Verified report</div>
+            </div>
+
+            <div class="project-header">
+              <h2 class="project-title">Rexss</h2>
+              <p class="project-subtitle">Guarded agentic XSS auditor</p>
+            </div>
+
+            <p class="project-desc">
+              LLMs are great at finding security flaws, including ones that don’t exist. So I built Rexss, an AI agent that audits web apps for cross-site scripting and has to back every finding with tool evidence. It also treats web pages with suspicion, because some of them try to give it instructions.
+            </p>
+            <p class="project-stat">0.90 ROC-AUC risk model, 100% of SSRF tests blocked</p>
+
+            <ul class="project-logos" aria-label="Rexss technologies">
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python">
+                <span>Python</span>
+              </li>
+              <li class="logo-item-sm">
+                <img class="icon-go" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/go/go-original.svg" alt="Go">
+                <span>Go</span>
+              </li>
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript">
+                <span>TypeScript</span>
+              </li>
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn">
+                <span>scikit-learn</span>
+              </li>
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="Docker">
+                <span>Docker</span>
+              </li>
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/redis/redis-original.svg" alt="Redis">
+                <span>Redis</span>
+              </li>
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                <span>PostgreSQL</span>
+              </li>
+            </ul>
+
+            <a class="project-link" href="https://github.com/PRAJWAL-S-7" target="_blank" rel="noopener noreferrer">
+              View on GitHub <span class="link-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Ask My Notes -->
+          <article class="project-card">
+            <div class="flow-panel" aria-label="Ask My Notes architecture flow">
+              <div class="flow-step">Your files</div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-step">Chunks</div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-step">Hybrid search</div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-step flow-step-accent">Answer</div>
+            </div>
+
+            <div class="project-header">
+              <h2 class="project-title">Ask My Notes</h2>
+              <p class="project-subtitle">RAG document Q&amp;A</p>
+            </div>
+
+            <p class="project-desc">
+              Upload your documents, ask questions in plain English and get answers from what’s actually in them. If the answer isn’t there, it isn’t supposed to improvise, a restraint many of us never showed in exams.
+            </p>
+            <p class="project-stat">TF-IDF and BM25 retrieval, no vector database</p>
+
+            <ul class="project-logos" aria-label="Ask My Notes technologies">
+              <li class="logo-item-sm">
+                <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python">
+                <span>Python</span>
+              </li>
+              <li class="logo-item-sm">
+                <img class="icon-django" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/django/django-plain.svg" alt="Django">
+                <span>Django</span>
+              </li>
+            </ul>
+
+            <a class="project-link" href="https://github.com/PRAJWAL-S-7" target="_blank" rel="noopener noreferrer">
+              View on GitHub <span class="link-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container section-inner">
+        <p class="section-eyebrow" id="skills-heading">Skills</p>
+
+        <div class="skills-layout">
+          <div class="skills-rows">
+            <div class="skill-group">
+              <h2 class="skill-group-title">AI and machine learning</h2>
+              <ul class="skill-logos">
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python">
+                  <span>Python</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pytorch/pytorch-original.svg" alt="PyTorch">
+                  <span>PyTorch</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn">
+                  <span>scikit-learn</span>
+                </li>
+                <li class="skill-logo">
+                  <img class="icon-pandas" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" alt="pandas">
+                  <span>pandas</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h2 class="skill-group-title">Backend and infrastructure</h2>
+              <ul class="skill-logos">
+                <li class="skill-logo">
+                  <img class="icon-django" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/django/django-plain.svg" alt="Django">
+                  <span>Django</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                  <span>PostgreSQL</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/redis/redis-original.svg" alt="Redis">
+                  <span>Redis</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="Docker">
+                  <span>Docker</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git">
+                  <span>Git</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" alt="Linux">
+                  <span>Linux</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h2 class="skill-group-title">Languages</h2>
+              <ul class="skill-logos">
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript">
+                  <span>TypeScript</span>
+                </li>
+                <li class="skill-logo">
+                  <img class="icon-go" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/go/go-original.svg" alt="Go">
+                  <span>Go</span>
+                </li>
+                <li class="skill-logo">
+                  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                  <span>C++</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="skills-ring-col" aria-label="LeetCode profile and problem solving highlight">
+            <a class="ring-wrapper ring-link" href="https://leetcode.com/u/Prjwal/" target="_blank" rel="noopener noreferrer" aria-label="View Prjwal on LeetCode — 840 problems solved">
+              <svg class="progress-ring" id="leetcodeRing" viewBox="0 0 260 260" aria-hidden="true">
+                <circle class="ring-track" cx="130" cy="130" r="112" fill="none" stroke="#4a3525" stroke-width="6" />
+                <circle class="ring-progress" cx="130" cy="130" r="112" fill="none" stroke="#d99a5b" stroke-width="6" stroke-linecap="round" />
+              </svg>
+              <div class="ring-center">
+                <span class="ring-value">840</span>
+                <span class="ring-label">LeetCode solved</span>
+                <span class="ring-sub">270 E · 509 M · 61 H</span>
+              </div>
+            </a>
+
+            <div class="lc-block">
+              <p class="lc-eyebrow">8 Badges Earned</p>
+              <ul class="lc-badges" aria-label="LeetCode badges">
+                <li class="lc-badge">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <circle cx="10" cy="8.5" r="5" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M10 5.8 L10.9 7.5 L12.7 7.8 L11.4 9 L11.7 10.8 L10 9.9 L8.3 10.8 L8.6 9 L7.3 7.8 L9.1 7.5 Z" fill="currentColor" />
+                    <path d="M7.4 13 L6.2 18 L10 16 L13.8 18 L12.6 13" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+                  </svg>
+                  <span>365 Days</span>
+                </li>
+                <li class="lc-badge">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 2.5 C11.5 6 15.5 7.6 15.5 11.8 C15.5 15 13 17.5 10 17.5 C7 17.5 4.5 15 4.5 11.8 C4.5 9.8 5.6 8.3 6.8 7.2 C6.8 8.7 7.7 9.6 8.5 9.9 C8 7.2 8.7 4.7 10 2.5 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+                  </svg>
+                  <span>200 Days ×2</span>
+                </li>
+                <li class="lc-badge">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 2.6 L15.8 5 V9.8 C15.8 13.6 13.3 16.4 10 17.6 C6.7 16.4 4.2 13.6 4.2 9.8 V5 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+                    <path d="M7.6 10.2 L9.3 11.9 L12.6 8.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>100 Days ×2</span>
+                </li>
+                <li class="lc-badge">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 3 L12 7.2 L16.6 7.8 L13.2 11 L14 15.6 L10 13.4 L6 15.6 L6.8 11 L3.4 7.8 L8 7.2 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+                  </svg>
+                  <span>50 Days ×2</span>
+                </li>
+                <li class="lc-badge">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <ellipse cx="10" cy="5.5" rx="6" ry="2.4" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M4 5.5 V10 C4 11.3 6.7 12.4 10 12.4 C13.3 12.4 16 11.3 16 10 V5.5" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M4 10 V14.5 C4 15.8 6.7 16.9 10 16.9 C13.3 16.9 16 15.8 16 14.5 V10" stroke="currentColor" stroke-width="1.3" />
+                  </svg>
+                  <span>Top SQL 50</span>
+                </li>
+              </ul>
+            </div>
+
+            <p class="skills-note">
+              LLM agents, RAG, tool calling, guardrails, LangChain, LangGraph
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION AND CONTACT -->
+    <section id="education" class="section education" aria-labelledby="education-heading">
+      <div class="container education-inner">
+        <div class="education-top">
+          <div class="education-list-col">
+            <p class="section-eyebrow" id="education-heading">Education</p>
+
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-year">2027</span>
+                <div class="timeline-content">
+                  <h2 class="timeline-degree">Master of Computer Applications</h2>
+                  <p class="timeline-school">NIT Warangal, expected</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-year">2022</span>
+                <div class="timeline-content">
+                  <h2 class="timeline-degree">B.Sc. Computer Science</h2>
+                  <p class="timeline-school">D.G. Ruparel College, Mumbai, CGPA 8.27</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-year">2019</span>
+                <div class="timeline-content">
+                  <h2 class="timeline-degree">Higher Secondary Certificate</h2>
+                  <p class="timeline-school">Hind Seva Parishad’s Public College, Mumbai</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-year">2017</span>
+                <div class="timeline-content">
+                  <h2 class="timeline-degree">Secondary School Certificate</h2>
+                  <p class="timeline-school">St. Paul’s Convent High School, Mumbai, 83.8%</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="education-emblem" aria-hidden="true">
+            <svg class="grad-cap-svg" viewBox="0 0 280 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="capHalo" cx="50%" cy="48%" r="50%">
+                  <stop offset="0%" stop-color="#d99a5b" stop-opacity="0.22" />
+                  <stop offset="55%" stop-color="#6b4a2f" stop-opacity="0.08" />
+                  <stop offset="100%" stop-color="#0e0a08" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="boardTop" x1="40" y1="54" x2="238" y2="138" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#4a3525" />
+                  <stop offset="50%" stop-color="#26190f" />
+                  <stop offset="100%" stop-color="#17100b" />
+                </linearGradient>
+                <linearGradient id="boardRim" x1="34" y1="94" x2="246" y2="144" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#d99a5b" stop-opacity="0.55" />
+                  <stop offset="50%" stop-color="#eadfce" stop-opacity="0.7" />
+                  <stop offset="100%" stop-color="#d99a5b" stop-opacity="0.4" />
+                </linearGradient>
+                <linearGradient id="crownFill" x1="78" y1="118" x2="202" y2="184" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3a2718" />
+                  <stop offset="52%" stop-color="#1f140d" />
+                  <stop offset="100%" stop-color="#0e0a08" />
+                </linearGradient>
+                <linearGradient id="tasselGrad" x1="206" y1="172" x2="206" y2="212" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#eadfce" />
+                  <stop offset="45%" stop-color="#d99a5b" />
+                  <stop offset="100%" stop-color="#8c5e34" />
+                </linearGradient>
+              </defs>
+
+              <!-- Warm ambient halo -->
+              <circle class="cap-halo" cx="140" cy="126" r="108" fill="url(#capHalo)" />
+
+              <!-- Subtle delicate orbit ring -->
+              <ellipse class="cap-orbit" cx="140" cy="124" rx="116" ry="52" transform="rotate(-12 140 124)" stroke="#4a3525" stroke-width="0.9" stroke-dasharray="4 6" opacity="0.6" />
+
+              <!-- Soft floating ground shadow -->
+              <ellipse class="cap-shadow" cx="140" cy="222" rx="64" ry="9" fill="#0e0a08" opacity="0.65" />
+
+              <!-- Subtle warm sparkles -->
+              <g class="cap-sparkles" fill="#d99a5b">
+                <path class="cap-sparkle s1" d="M52 54 L54.5 60 L60.5 62.5 L54.5 65 L52 71 L49.5 65 L43.5 62.5 L49.5 60 Z" opacity="0.7" />
+                <path class="cap-sparkle s2" d="M228 46 L229.8 50.5 L234.5 52.3 L229.8 54.1 L228 58.6 L226.2 54.1 L221.5 52.3 L226.2 50.5 Z" fill="#eadfce" opacity="0.65" />
+                <circle class="cap-sparkle s3" cx="240" cy="158" r="2.2" opacity="0.65" />
+                <circle class="cap-sparkle s4" cx="44" cy="156" r="1.8" fill="#eadfce" opacity="0.55" />
+              </g>
+
+              <!-- Floating graduation cap -->
+              <g class="cap-float">
+                <!-- Crown / skullcap -->
+                <path d="M80 116 L80 164 C80 185 200 185 200 164 L200 116 Z" fill="url(#crownFill)" stroke="#6b4a2f" stroke-width="1.3" />
+                <!-- Crown subtle bottom gold band -->
+                <path d="M80 156 C80 177 200 177 200 156" stroke="#d99a5b" stroke-width="1" stroke-opacity="0.45" />
+                <!-- Crown inner highlight arc -->
+                <path d="M98 136 C112 152 146 158 178 148" stroke="#eadfce" stroke-width="0.9" stroke-opacity="0.16" stroke-linecap="round" />
+
+                <!-- Front bevel thickness of mortarboard -->
+                <path d="M34 94 L140 144 L140 151 L34 101 Z" fill="#17100b" stroke="#6b4a2f" stroke-width="1.1" stroke-linejoin="round" />
+                <path d="M246 94 L140 144 L140 151 L246 101 Z" fill="#26190f" stroke="#6b4a2f" stroke-width="1.1" stroke-linejoin="round" />
+
+                <!-- Mortarboard top diamond -->
+                <polygon points="140,46 246,94 140,144 34,94" fill="url(#boardTop)" stroke="url(#boardRim)" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Inner etched framing line on board -->
+                <polygon points="140,56 226,94 140,134 54,94" stroke="#d99a5b" stroke-width="0.7" stroke-opacity="0.32" stroke-linejoin="round" />
+
+                <!-- Swinging tassel anchored at top button -->
+                <g class="cap-tassel">
+                  <path d="M140 94 C166 98 190 106 206 119 L206 172" stroke="#d99a5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <!-- Tassel knot / collar -->
+                  <rect x="201" y="168" width="10" height="8" rx="3" fill="#eadfce" stroke="#d99a5b" stroke-width="0.8" />
+                  <!-- Tassel fringe -->
+                  <path d="M202 176 L195 210 C202 213 210 213 217 210 L210 176 Z" fill="url(#tasselGrad)" />
+                  <path d="M204 176 L201 211 M206 176 L206 212 M208 176 L211 211" stroke="#26190f" stroke-width="0.8" stroke-opacity="0.45" />
+                </g>
+
+                <!-- Center button -->
+                <ellipse cx="140" cy="94" rx="8.5" ry="4.8" fill="#d99a5b" stroke="#eadfce" stroke-width="1" />
+                <ellipse cx="138" cy="92.8" rx="2.5" ry="1.2" fill="#eadfce" opacity="0.85" />
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <h2 class="footer-heading">Let’s build something that works.</h2>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://github.com/PRAJWAL-S-7" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/prajwal-sonkusare-7370b0325/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prajwalsonkusare14@gmail.com" target="_blank" rel="noopener noreferrer">Email me</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
